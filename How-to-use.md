@@ -1,0 +1,1 @@
+Just launch it, wait, and press A.
